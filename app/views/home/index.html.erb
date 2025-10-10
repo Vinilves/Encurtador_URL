@@ -1,0 +1,26 @@
+<section class="py-8 sm:py-12 lg:py-16 bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800 mt-0">  <!-- py-8 min em mobile para compacto; mt-0 para integrar com navbar -->
+  <div class="max-w-2xl w-full mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 text-center">  <!-- px-3 min em mobile para evitar cola nas laterais; w-full explícito -->
+    <% if user_signed_in? %>
+      <div class="space-y-4 sm:space-y-6">        
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white leading-tight line-clamp-2 px-2">  <!-- Escala gradual; line-clamp-2 para truncar se email longo; px-2 extra em mobile -->
+          Olá, <%= current_user.email %>!
+        </h2>
+        
+        <p class="text-base sm:text-lg text-gray-600 dark:text-gray-300 max-w-sm sm:max-w-md mx-auto leading-relaxed overflow-wrap-break-word px-2">  <!-- max-w-sm em mobile; leading-relaxed para legibilidade; overflow-wrap para quebras -->
+          Bem-vindo de volta ao seu encurtador de URLs. Pronto para criar algo novo?
+        </p>
+      </div>
+    <% else %>
+      <div class="space-y-4 sm:space-y-6"> 
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white leading-tight line-clamp-2 px-2">  <!-- Escala gradual; px-2 para mobile -->
+          Bem-vindo(a) ao Encurtador URL!
+        </h1>
+        
+        <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-sm sm:max-w-md mx-auto leading-relaxed overflow-wrap-break-word px-2">  <!-- max-w-sm em mobile; overflow-wrap para textos longos -->
+          Crie URLs curtas e fáceis de compartilhar. Faça login ou cadastre-se para entrar na aplicação.
+        </p>
+        
+      </div>
+    <% end %>
+  </div>
+</section>
