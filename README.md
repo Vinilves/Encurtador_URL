@@ -82,7 +82,7 @@ Para uma melhor análise sobre o sistema, irei deixar abaixo um vídeo mostrando
 - Gem Devise (Autenticação)
 
 ## Licença
-Projeto desenvolvido para fins acadêmicos
+Este projeto está licenciado sob os termos da licença MIT. Consulte o arquivo [LICENSE](./LICENSE) para mais informações.
 
 ## Informações Adicionais
 **Discente:** Vinícius Alves <br>
